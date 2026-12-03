@@ -204,339 +204,357 @@ Llega la Navidad al valle, y el romance está en el aire. Daniel y Miguel descub
 Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
         <episode-num system="onscreen">Episodio 49</episode-num>
     </programme>
-    <programme start="20261202060000 -0500" stop="20261202064000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202060000 -0500" stop="20261202060200 -0500" channel="WarnerChannel.gt">
+        <title lang="es">TNT Buzz</title>
+        <desc lang="es">Temporada 15 Episodio 103
+Programa de entrevista, reportaje y noticias del mundo del entretenimiento que lo ponen al corriente del acontecer actual.</desc>
+        <episode-num system="onscreen">Temporada 15 Episodio 103</episode-num>
+    </programme>
+    <programme start="20261202060200 -0500" stop="20261202064200 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 4 Episodio 1 — ¡Comencemos!
 Johnny y Daniel combinan sus dojos, pero sus estilos opuestos chocan de inmediato. Kreese intenta persuadir a un antiguo socio para que se una a Cobra Kai.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 1</episode-num>
     </programme>
-    <programme start="20261202064000 -0500" stop="20261202071400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202064200 -0500" stop="20261202071400 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 4 Episodio 2 — Primero estar de pie
 Johnny aprende estrategias defensivas mientras Daniel practica cómo atacar. Amanda confronta a Tory. Kenny, el nuevo alumno, es acosado en la escuela.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 2</episode-num>
     </programme>
-    <programme start="20261202071400 -0500" stop="20261202073400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202071400 -0500" stop="20261202073700 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 12 — La inestabilidad del robot asesino
 Cuando Penny hiere los sentimientos de Wolowitz, este queda tan dolido que pasa a un estado de aturdimiento depresivo, lo que hace que el resto de los chicos se quede sin su miembro más importante para una muy cercana competición.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 12</episode-num>
     </programme>
-    <programme start="20261202073400 -0500" stop="20261202075800 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202073700 -0500" stop="20261202080000 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 13 — El algoritmo de la amistad
 Sheldon, dentro de su particularidad, desarrolla un procedimiento científico para hacer amigos.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 13</episode-num>
     </programme>
-    <programme start="20261202075800 -0500" stop="20261202082100 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202080000 -0500" stop="20261202082400 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 14 — La permeabilidad financiera
 La solución que Sheldon propone para resolver los problemas financieros de Penny termina enfrentando a Leonard con Kurt, el corpulento exnovio de la joven.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 14</episode-num>
     </programme>
-    <programme start="20261202082100 -0500" stop="20261202084200 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202082400 -0500" stop="20261202084700 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 15 — La capacitación maternal
 Leonard y Penny se unen tras la desastrosa visita de la madre psiquiatra de Leonard.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 15</episode-num>
     </programme>
-    <programme start="20261202084200 -0500" stop="20261202090400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202084700 -0500" stop="20261202091000 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 16 — La saturación del cojín
 Un juego de paintball conducirá a una pelea entre Penny y Leonard, mientras que Howard, por su lado, conseguirá un poco de cariño de una antigua amiga.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 16</episode-num>
     </programme>
-    <programme start="20261202090400 -0500" stop="20261202092700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202091000 -0500" stop="20261202093300 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 17 — El desacoplamiento Terminator
 Durante un viaje en tren Sheldon, Leonard, Raj y Wolwitz se encontraran con una actriz famosa.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 17</episode-num>
     </programme>
-    <programme start="20261202092700 -0500" stop="20261202095100 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202093300 -0500" stop="20261202095700 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 8 — Suelta a los perros
 Incapaz de dormir, Alan sigue la sugerencia de Charlie y se va a trotar a la playa. Después de que su carrera da un giro desastroso, acude a un psiquiatra con la esperanza de descubrir el origen de su insomnio.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 8</episode-num>
     </programme>
-    <programme start="20261202095100 -0500" stop="20261202101400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202095700 -0500" stop="20261202102100 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 9 — Corey's Been Dead for an Hour
 En medio de una cita doble, Charlie se molesta con Alan por pedirle constantemente dinero y prometiendo pagar la cuenta la próxima vez. Cuando Alan lo deja a cargo de la cuenta, Charlie trata de ganarle en su propio juego.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 9</episode-num>
     </programme>
-    <programme start="20261202101400 -0500" stop="20261202103700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202102100 -0500" stop="20261202104500 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 10 — Besar a Abraham Lincoln
 La nueva novia con la que vive Charlie está patinando sobre hielo delgado con Berta al amenazar el estatus de su perro alfa. Mientras tanto, Kandi deja que Alan vuelva a tener sexo con ella para que no venda el condominio.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 10</episode-num>
     </programme>
-    <programme start="20261202103700 -0500" stop="20261202110000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202104500 -0500" stop="20261202110900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 11 — Tacaño hasta las muelas
 Cuando Charlie se prepara para una apasionada Nochebuena solo con su pareja, sus amigos y familiares continúan apareciendo y quedándose hasta que Charlie descubre que es el anfitrión de una fiesta no planificada.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 11</episode-num>
     </programme>
-    <programme start="20261202110000 -0500" stop="20261202112500 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202110900 -0500" stop="20261202113300 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 12 — Castrando borregos en Montana
 Cuando Berta descubre que Alan ha estado saliendo en secreto con su hija, Naomi, él espera problemas. Pero la reacción de Berta es sorprendente y mucho peor de la que Alan podría haber imaginado.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 12</episode-num>
     </programme>
-    <programme start="20261202112500 -0500" stop="20261202114700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202113300 -0500" stop="20261202115700 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 13 — Tranquilo, Meteoro
 Jake le dice a Charlie y Alan que frecuentemente oye a Judith y a su novio, Herb, teniendo relaciones. Por otra parte, Rose ayuda a Charlie a manejar poco a poco un perturbador recuerdo reprimido, evocado por la revelación de Jake.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 13</episode-num>
     </programme>
-    <programme start="20261202114700 -0500" stop="20261202122600 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202115700 -0500" stop="20261202123600 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 5 Episodio 9 — Sobrevivientes
 Tory tiene una actitud desafiante. Mantaraya lucha con su conciencia. Una noche de celebración en la ciudad da un giro inesperado para Johnny, Daniel y Chozen.</desc>
         <episode-num system="onscreen">Temporada 5 Episodio 9</episode-num>
     </programme>
-    <programme start="20261202122600 -0500" stop="20261202142800 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202123600 -0500" stop="20261202143800 -0500" channel="WarnerChannel.gt">
         <title lang="es">Charlie y la fábrica de chocolate</title>
         <desc lang="es">Charlie Bucket, un niño muy bueno de una familia muy pobre, gana un concurso para disfrutar de una visita de un día a la gigantesca fábrica de chocolate del excéntrico Willy Wonka y su equipo de Oompa-Loompas, junto con otros cuatro niños.</desc>
     </programme>
-    <programme start="20261202142800 -0500" stop="20261202165100 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202143800 -0500" stop="20261202165800 -0500" channel="WarnerChannel.gt">
         <title lang="es">El plan perfecto</title>
         <desc lang="es">Durante un asalto a un banco de Manhattan, un rudo policía y un inteligente ladrón se enfrentan en el clásico juego del gato y el ratón, en medio del cual se encuentran los rehenes.</desc>
     </programme>
-    <programme start="20261202165100 -0500" stop="20261202192300 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202165800 -0500" stop="20261202192800 -0500" channel="WarnerChannel.gt">
         <title lang="es">El hombre de acero</title>
         <desc lang="es">Transportado a la Tierra hace años desde Krypton, Clark ha crecido en una granja de Kansas. Criado con los valores de sus padres adoptivos, descubre que tiene grandes poderes que le exigirán grandes responsabilidades.</desc>
     </programme>
-    <programme start="20261202192300 -0500" stop="20261202220000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202192800 -0500" stop="20261202220000 -0500" channel="WarnerChannel.gt">
         <title lang="es">El Hombre Araña 3</title>
         <desc lang="es">Peter parece haber conseguido un equilibrio entre su relación con Mary Jane y sus responsabilidades como súperhéroe. Pero una tormenta amenaza en el horizonte: su traje cambia de repente, volviéndose negro y mejorando sus poderes.</desc>
     </programme>
-    <programme start="20261202220000 -0500" stop="20261202235000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202220000 -0500" stop="20261202233400 -0500" channel="WarnerChannel.gt">
         <title lang="es">Kung Fu Panda 3</title>
         <desc lang="es">Cuando Po se reencuentra con su padre perdido, ambos emprenden un viaje a un paraíso secreto. Sin embargo, Po tiene una nueva misión: el villano Kai ha empezado a atacar a los maestros Kung Fu para quedarse con sus poderes.</desc>
     </programme>
-    <programme start="20261202235000 -0500" stop="20261203001000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202233400 -0500" stop="20261202235800 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 12 — La inestabilidad del robot asesino
 Cuando Penny hiere los sentimientos de Wolowitz, este queda tan dolido que pasa a un estado de aturdimiento depresivo, lo que hace que el resto de los chicos se quede sin su miembro más importante para una muy cercana competición.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 12</episode-num>
     </programme>
-    <programme start="20261203001000 -0500" stop="20261203003400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261202235800 -0500" stop="20261203002100 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 13 — El algoritmo de la amistad
 Sheldon, dentro de su particularidad, desarrolla un procedimiento científico para hacer amigos.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 13</episode-num>
     </programme>
-    <programme start="20261203003400 -0500" stop="20261203005800 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203002100 -0500" stop="20261203004500 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 14 — La permeabilidad financiera
 La solución que Sheldon propone para resolver los problemas financieros de Penny termina enfrentando a Leonard con Kurt, el corpulento exnovio de la joven.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 14</episode-num>
     </programme>
-    <programme start="20261203005800 -0500" stop="20261203012100 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203004500 -0500" stop="20261203010800 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 15 — La capacitación maternal
 Leonard y Penny se unen tras la desastrosa visita de la madre psiquiatra de Leonard.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 15</episode-num>
     </programme>
-    <programme start="20261203012100 -0500" stop="20261203014200 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203010800 -0500" stop="20261203013100 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 16 — La saturación del cojín
 Un juego de paintball conducirá a una pelea entre Penny y Leonard, mientras que Howard, por su lado, conseguirá un poco de cariño de una antigua amiga.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 16</episode-num>
     </programme>
-    <programme start="20261203014200 -0500" stop="20261203020400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203013100 -0500" stop="20261203015400 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 17 — El desacoplamiento Terminator
 Durante un viaje en tren Sheldon, Leonard, Raj y Wolwitz se encontraran con una actriz famosa.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 17</episode-num>
     </programme>
-    <programme start="20261203020400 -0500" stop="20261203022700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203015400 -0500" stop="20261203021700 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 8 — Suelta a los perros
 Incapaz de dormir, Alan sigue la sugerencia de Charlie y se va a trotar a la playa. Después de que su carrera da un giro desastroso, acude a un psiquiatra con la esperanza de descubrir el origen de su insomnio.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 8</episode-num>
     </programme>
-    <programme start="20261203022700 -0500" stop="20261203025000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203021700 -0500" stop="20261203024000 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 9 — Corey's Been Dead for an Hour
 En medio de una cita doble, Charlie se molesta con Alan por pedirle constantemente dinero y prometiendo pagar la cuenta la próxima vez. Cuando Alan lo deja a cargo de la cuenta, Charlie trata de ganarle en su propio juego.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 9</episode-num>
     </programme>
-    <programme start="20261203025000 -0500" stop="20261203031100 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203024000 -0500" stop="20261203030400 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 10 — Besar a Abraham Lincoln
 La nueva novia con la que vive Charlie está patinando sobre hielo delgado con Berta al amenazar el estatus de su perro alfa. Mientras tanto, Kandi deja que Alan vuelva a tener sexo con ella para que no venda el condominio.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 10</episode-num>
     </programme>
-    <programme start="20261203031100 -0500" stop="20261203033400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203030400 -0500" stop="20261203032700 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 11 — Tacaño hasta las muelas
 Cuando Charlie se prepara para una apasionada Nochebuena solo con su pareja, sus amigos y familiares continúan apareciendo y quedándose hasta que Charlie descubre que es el anfitrión de una fiesta no planificada.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 11</episode-num>
     </programme>
-    <programme start="20261203033400 -0500" stop="20261203035800 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203032700 -0500" stop="20261203035000 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 12 — Castrando borregos en Montana
 Cuando Berta descubre que Alan ha estado saliendo en secreto con su hija, Naomi, él espera problemas. Pero la reacción de Berta es sorprendente y mucho peor de la que Alan podría haber imaginado.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 12</episode-num>
     </programme>
-    <programme start="20261203035800 -0500" stop="20261203042100 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203035000 -0500" stop="20261203041300 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 13 — Tranquilo, Meteoro
 Jake le dice a Charlie y Alan que frecuentemente oye a Judith y a su novio, Herb, teniendo relaciones. Por otra parte, Rose ayuda a Charlie a manejar poco a poco un perturbador recuerdo reprimido, evocado por la revelación de Jake.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 13</episode-num>
     </programme>
-    <programme start="20261203042100 -0500" stop="20261203050500 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203041300 -0500" stop="20261203045500 -0500" channel="WarnerChannel.gt">
         <title lang="es">All American</title>
         <desc lang="es">Temporada 6 Episodio 5 — Trust Issues
 Spencer ayuda a un jugador de South Crenshaw High School. Mientras tanto, la mejor amiga de Olivia provoca tensión entre ésta y Spencer.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 5</episode-num>
     </programme>
-    <programme start="20261203050500 -0500" stop="20261203060000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203045500 -0500" stop="20261203053500 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 4 Episodio 1 — ¡Comencemos!
 Johnny y Daniel combinan sus dojos, pero sus estilos opuestos chocan de inmediato. Kreese intenta persuadir a un antiguo socio para que se una a Cobra Kai.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 1</episode-num>
     </programme>
-    <programme start="20261203060000 -0500" stop="20261203063700 -0500" channel="WarnerChannel.gt">
-        <title lang="es">Cobra Kai</title>
-        <desc lang="es">Temporada 4 Episodio 3 — Luego aprender a volar
-Kenny intenta entrenar en Cobra Kai con el apoyo de Robby, mientras Johnny le pide a Sam que aprenda a confiar en sí misma.</desc>
-        <episode-num system="onscreen">Temporada 4 Episodio 3</episode-num>
+    <programme start="20261203053500 -0500" stop="20261203054900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Hollywood One on One</title>
+        <desc lang="es">Episodio 58
+Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
+        <episode-num system="onscreen">Episodio 58</episode-num>
     </programme>
-    <programme start="20261203063700 -0500" stop="20261203071200 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203054900 -0500" stop="20261203060000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Hollywood One on One</title>
+        <desc lang="es">Episodio 59
+Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
+        <episode-num system="onscreen">Episodio 59</episode-num>
+    </programme>
+    <programme start="20261203060000 -0500" stop="20261203063500 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 4 Episodio 4 — Bicefalia
 Kreese lleva a Terry de vuelta a Cobra Kai, pero su antiguo socio no quiere repetir la historia. Por otro lado, Daniel entrena a Miguel y Johnny no puede controlar los celos que le provoca.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 4</episode-num>
     </programme>
-    <programme start="20261203071200 -0500" stop="20261203090700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203063500 -0500" stop="20261203065800 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Search Party</title>
+        <desc lang="es">Temporada 3 Episodio 3 — El denunciante
+Dada la cantidad de evidencias en su contra, Dory, Drew y su equipo legal poco inspirador, se debaten para poder preparar una estrategia de defensa medianamente decente, mientras Portia y Elliott son interrogados agresivamente.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261203065800 -0500" stop="20261203092200 -0500" channel="WarnerChannel.gt">
         <title lang="es">El Hombre Araña 3</title>
         <desc lang="es">Peter parece haber conseguido un equilibrio entre su relación con Mary Jane y sus responsabilidades como súperhéroe. Pero una tormenta amenaza en el horizonte: su traje cambia de repente, volviéndose negro y mejorando sus poderes.</desc>
     </programme>
-    <programme start="20261203090700 -0500" stop="20261203093000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203092200 -0500" stop="20261203094400 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 18 — El nano-cúmulo de las canciones para trabajar
 El negocio de productos caseros para el cabello se convierte en una pesadilla cuando un acelerado Sheldon decide tomar el control de todo.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 18</episode-num>
     </programme>
-    <programme start="20261203093000 -0500" stop="20261203095200 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203094400 -0500" stop="20261203100600 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 19 — La yuxtaposicion de la prostituta muerta
 Penny se siente amenazada cuando al edificio en el que viven ella y sus amigos se muda una atractiva chica, que según Penny se está aprovechando de sus muy queridos vecinos.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 19</episode-num>
     </programme>
-    <programme start="20261203095200 -0500" stop="20261203101300 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203100600 -0500" stop="20261203102700 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 20 — El isótopo Hofstadter
 Leonard está molesto cuando Stuart, de la tienda de cómics, comienza a salir con Penny y convence a Howard y Raj para que lo lleven a un bar para que pueda elegir a su propia mujer.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 20</episode-num>
     </programme>
-    <programme start="20261203101300 -0500" stop="20261203103600 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203102700 -0500" stop="20261203105200 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 21 — La re-normalización de Las Vegas
 Leonard y Raj deciden llevarse a Wolowitz a Las Vegas para que se recupere de su rompimiento con Leslie. Sheldon, por su lado, se queda finalmente solo en la casa, tal como lo había estado deseando.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 21</episode-num>
     </programme>
-    <programme start="20261203103600 -0500" stop="20261203105700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203105200 -0500" stop="20261203111200 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 22 — La turbulencia de la materia secreta
 Stuart le pide un consejo a Leonard sobre su segunda cita con Penny y este último debera decidir entre su honestidad o su egoismo.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 22</episode-num>
     </programme>
-    <programme start="20261203105700 -0500" stop="20261203112100 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203111200 -0500" stop="20261203113500 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 23 — La expedición monopolar
 La idea de que los chicos vayan a pasar todo su verano trabajando en el Polo Norte hace que Penny reevalúe sus sentimientos por Leonard.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 23</episode-num>
     </programme>
-    <programme start="20261203112100 -0500" stop="20261203114200 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203113500 -0500" stop="20261203115900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 14 — Es salchichon, no salami
 Después de conocer a Danielle, la nueva vecina sexy, Charlie descubre que comparte algunos intereses con Alan y trata de emparejarlos.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 14</episode-num>
     </programme>
-    <programme start="20261203114200 -0500" stop="20261203120500 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203115900 -0500" stop="20261203122300 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 15 — Mi maldita acosadora
 Cuando Rose anuncia que se mudará a Londres permanentemente, Charly se percata de que debe enfrentar sus verdaderos sentimientos hacia ella. Mientras tanto, Alan prueba un buscador de citas en línea con resultados inesperados.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 15</episode-num>
     </programme>
-    <programme start="20261203120500 -0500" stop="20261203122900 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203122300 -0500" stop="20261203124700 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 16 — Los jóvenes también tienen flemas
 Charlie intenta convencer a Alan de que ninguno es demasiado viejo para no disfrutar de una juvenil y salvaje fiesta.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 16</episode-num>
     </programme>
-    <programme start="20261203122900 -0500" stop="20261203125400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203124700 -0500" stop="20261203131100 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 17 — Me revolqué con un comunista
 Evelyn se indigna durante el funeral de uno de sus amigos, pues le parece imperdonable que nadie lleve luto. Alan y Charlie tratan de convencerla de que su actitud podría conducir a que nadie vista de luto en su funeral cuando ella muera.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 17</episode-num>
     </programme>
-    <programme start="20261203125400 -0500" stop="20261203131700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203131100 -0500" stop="20261203133500 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 18 — Vida feliz en Posterilandia
 Alan reflexiona sobre el escaso tiempo que pasa con su hijo al ver las paredes del cuarto de Jake forradas con afiches de chicas en poses provocadoras.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 18</episode-num>
     </programme>
-    <programme start="20261203131700 -0500" stop="20261203133700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203133500 -0500" stop="20261203135900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 19 — Suave como un Ken
 Finalmente se acerca el día en que Judith y Herb contraerán matrimonio, eso quiere decir que Alan no deberá seguir firmando cheques por manutención. Mientras tanto Charlie consigue una nueva mejor amiga.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 19</episode-num>
     </programme>
-    <programme start="20261203133700 -0500" stop="20261203143200 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203135900 -0500" stop="20261203145000 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 5 Episodio 10 — La cabeza de la serpiente
 Se desata una noche de combate cuando Johnny, Daniel, Chozen y los estudiantes suman sus fuerzas y destrezas para exponer y derrotar a Terry.</desc>
         <episode-num system="onscreen">Temporada 5 Episodio 10</episode-num>
     </programme>
-    <programme start="20261203143200 -0500" stop="20261203160400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203145000 -0500" stop="20261203162100 -0500" channel="WarnerChannel.gt">
         <title lang="es">Madagascar</title>
         <desc lang="es">Alex, Marty, Merman y Gloria, un grupo de animales que hasta ahora han vivido felices en un zoológico, deciden escaparse y explorar el mundo desconocido, sin imaginar dónde acabará su aventura.</desc>
     </programme>
-    <programme start="20261203160400 -0500" stop="20261203180500 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203162100 -0500" stop="20261203182100 -0500" channel="WarnerChannel.gt">
         <title lang="es">Un jefe en pañales 2: Negocios de familia</title>
         <desc lang="es">Los hermanos Templeton se han convertido en adultos y se han alejado el uno del otro, pero un nuevo jefe bebé con un enfoque de vanguardia está a punto de unirlos nuevamente e inspirar un nuevo negocio familiar.</desc>
     </programme>
-    <programme start="20261203180500 -0500" stop="20261203195600 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203182100 -0500" stop="20261203195900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Kung Fu Panda 3</title>
         <desc lang="es">Cuando Po se reencuentra con su padre perdido, ambos emprenden un viaje a un paraíso secreto. Sin embargo, Po tiene una nueva misión: el villano Kai ha empezado a atacar a los maestros Kung Fu para quedarse con sus poderes.</desc>
     </programme>
-    <programme start="20261203195600 -0500" stop="20261203220000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203195900 -0500" stop="20261203220000 -0500" channel="WarnerChannel.gt">
         <title lang="es">Terremoto: la falla de San Andrés</title>
         <desc lang="es">La falla de San Andrés acaba cediendo ante las temibles fuerzas telúricas y desencadena un terremoto de magnitud nueve en California. Ray y su ex esposa Emma viajarán a San Francisco para salvar a su única hija, Blake.</desc>
     </programme>
-    <programme start="20261203220000 -0500" stop="20261204002300 -0500" channel="WarnerChannel.gt">
+    <programme start="20261203220000 -0500" stop="20261204001900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Un sueño posible</title>
         <desc lang="es">Michael Oher es un joven afroamericano sin hogar, que encuentra ayuda y cobijo de una familia dispuesta a prestarle el apoyo necesario para que pueda desarrollar todo su potencial, tanto en el deporte como en la vida.</desc>
     </programme>
-    <programme start="20261204002300 -0500" stop="20261204004500 -0500" channel="WarnerChannel.gt">
+    <programme start="20261204001900 -0500" stop="20261204004200 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 18 — El nano-cúmulo de las canciones para trabajar
 El negocio de productos caseros para el cabello se convierte en una pesadilla cuando un acelerado Sheldon decide tomar el control de todo.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 18</episode-num>
     </programme>
-    <programme start="20261204004500 -0500" stop="20261204010600 -0500" channel="WarnerChannel.gt">
+    <programme start="20261204004200 -0500" stop="20261204010400 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 19 — La yuxtaposicion de la prostituta muerta
 Penny se siente amenazada cuando al edificio en el que viven ella y sus amigos se muda una atractiva chica, que según Penny se está aprovechando de sus muy queridos vecinos.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 19</episode-num>
     </programme>
-    <programme start="20261204010600 -0500" stop="20261204012900 -0500" channel="WarnerChannel.gt">
+    <programme start="20261204010400 -0500" stop="20261204012600 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 20 — El isótopo Hofstadter
 Leonard está molesto cuando Stuart, de la tienda de cómics, comienza a salir con Penny y convence a Howard y Raj para que lo lleven a un bar para que pueda elegir a su propia mujer.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 20</episode-num>
     </programme>
-    <programme start="20261204012900 -0500" stop="20261204015200 -0500" channel="WarnerChannel.gt">
+    <programme start="20261204012600 -0500" stop="20261204015000 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 21 — La re-normalización de Las Vegas
 Leonard y Raj deciden llevarse a Wolowitz a Las Vegas para que se recupere de su rompimiento con Leslie. Sheldon, por su lado, se queda finalmente solo en la casa, tal como lo había estado deseando.</desc>
         <episode-num system="onscreen">Temporada 2 Episodio 21</episode-num>
     </programme>
-    <programme start="20261204015200 -0500" stop="20261204021000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261204015000 -0500" stop="20261204021000 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 2 Episodio 22 — La turbulencia de la materia secreta
 Stuart le pide un consejo a Leonard sobre su segunda cita con Penny y este último debera decidir entre su honestidad o su egoismo.</desc>
@@ -560,35 +578,47 @@ Después de conocer a Danielle, la nueva vecina sexy, Charlie descubre que compa
 Cuando Rose anuncia que se mudará a Londres permanentemente, Charly se percata de que debe enfrentar sus verdaderos sentimientos hacia ella. Mientras tanto, Alan prueba un buscador de citas en línea con resultados inesperados.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 15</episode-num>
     </programme>
-    <programme start="20261204032000 -0500" stop="20261204034100 -0500" channel="WarnerChannel.gt">
+    <programme start="20261204032000 -0500" stop="20261204034200 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 16 — Los jóvenes también tienen flemas
 Charlie intenta convencer a Alan de que ninguno es demasiado viejo para no disfrutar de una juvenil y salvaje fiesta.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 16</episode-num>
     </programme>
-    <programme start="20261204034100 -0500" stop="20261204040500 -0500" channel="WarnerChannel.gt">
+    <programme start="20261204034200 -0500" stop="20261204040600 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 17 — Me revolqué con un comunista
 Evelyn se indigna durante el funeral de uno de sus amigos, pues le parece imperdonable que nadie lleve luto. Alan y Charlie tratan de convencerla de que su actitud podría conducir a que nadie vista de luto en su funeral cuando ella muera.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 17</episode-num>
     </programme>
-    <programme start="20261204040500 -0500" stop="20261204042800 -0500" channel="WarnerChannel.gt">
+    <programme start="20261204040600 -0500" stop="20261204042900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 18 — Vida feliz en Posterilandia
 Alan reflexiona sobre el escaso tiempo que pasa con su hijo al ver las paredes del cuarto de Jake forradas con afiches de chicas en poses provocadoras.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 18</episode-num>
     </programme>
-    <programme start="20261204042800 -0500" stop="20261204045000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261204042900 -0500" stop="20261204045100 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 4 Episodio 19 — Suave como un Ken
 Finalmente se acerca el día en que Judith y Herb contraerán matrimonio, eso quiere decir que Alan no deberá seguir firmando cheques por manutención. Mientras tanto Charlie consigue una nueva mejor amiga.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 19</episode-num>
     </programme>
-    <programme start="20261204045000 -0500" stop="20261204060000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261204045100 -0500" stop="20261204053500 -0500" channel="WarnerChannel.gt">
         <title lang="es">All American</title>
         <desc lang="es">Temporada 6 Episodio 6 — Connection
 Spencer y Olivia lidian con sus problemas, Jordan hace un descubrimiento inesperado sobre Layla y Laura le da noticias difíciles a Coop.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261204053500 -0500" stop="20261204054800 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Hollywood One on One</title>
+        <desc lang="es">Episodio 61
+Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
+        <episode-num system="onscreen">Episodio 61</episode-num>
+    </programme>
+    <programme start="20261204054800 -0500" stop="20261204060000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Hollywood One on One</title>
+        <desc lang="es">Episodio 62
+Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
+        <episode-num system="onscreen">Episodio 62</episode-num>
     </programme>
     <programme start="20261204060000 -0500" stop="20261204063100 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
@@ -1106,9 +1136,17 @@ Daniel invita a Anthony a unirse a Miyagi-Do, pero descubre que no conoce a su h
 Miguel y Sam están emocionados por el baile escolar hasta que otra pareja aparece inesperadamente. Terry lleva a Johnny a un lugar muy familiar.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 8</episode-num>
     </programme>
-    <programme start="20261207060000 -0500" stop="20261207072300 -0500" channel="WarnerChannel.gt">
-        <title lang="es">Warner Series Block</title>
-        <desc lang="es">Disfruta de series de renombre internacional, con los mejores actores y los episodios más divertidos.</desc>
+    <programme start="20261207060000 -0500" stop="20261207063300 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 4 Episodio 9 — La caída
+Ha empezado el torneo anual de kárate de All Valley. Varios dojos compiten por ser los mejores y, de paso, ajustar algunas cuentas personales.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261207063300 -0500" stop="20261207072300 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 4 Episodio 10 — El ascenso
+El torneo tiene un final impactante, cuyas consecuencias hacen que sus participantes se tambaleen y dos campeones se enfrenten a un futuro incierto.</desc>
+        <episode-num system="onscreen">Temporada 4 Episodio 10</episode-num>
     </programme>
     <programme start="20261207072300 -0500" stop="20261207074500 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
