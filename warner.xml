@@ -1462,179 +1462,121 @@ Robbie está en problemas con su padre. Johnny planea cerrar Cobra Kai después 
         <title lang="es">1917</title>
         <desc lang="es">En lo más crudo de la Primera Guerra Mundial, dos jóvenes soldados británicos, Schofield y Blake reciben una misión aparentemente imposible.</desc>
     </programme>
-    <programme start="20261210000600 -0500" stop="20261210021300 -0500" channel="WarnerChannel.gt">
-        <title lang="es">El justiciero 2</title>
-        <desc lang="es">Robert McCall se entera de que una de sus amigas, Susan, ha sido asesinada. McCall decide volver a sus viejos métodos y buscar, encontrar y castigar a los perpetradores.</desc>
+    <programme start="20261210060000 -0500" stop="20261210060900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Hollywood One on One</title>
+        <desc lang="es">Episodio 65
+Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
+        <episode-num system="onscreen">Episodio 65</episode-num>
     </programme>
-    <programme start="20261210021300 -0500" stop="20261210023400 -0500" channel="WarnerChannel.gt">
-        <title lang="es">The Big Bang Theory</title>
-        <desc lang="es">Temporada 4 Episodio 8 — La excitación de 21 segundos
-Los chicos acampan toda la noche esperando ver un corte extendido de Indiana Jones, mientras Amy se une a la noche de las niñas con Penny y Bernadette.</desc>
-        <episode-num system="onscreen">Temporada 4 Episodio 8</episode-num>
-    </programme>
-    <programme start="20261210023400 -0500" stop="20261210025700 -0500" channel="WarnerChannel.gt">
-        <title lang="es">The Big Bang Theory</title>
-        <desc lang="es">Temporada 4 Episodio 9 — La complejidad del novio
-El padre de Penny está de visita y ella le pide a Leonard que le siga la corriente en una mentira que ella le había dicho previamente a su padre. Mientras tanto, Haward, Raj y Bernadette pasan la noche haciendo un proyecto de astronomía.</desc>
-        <episode-num system="onscreen">Temporada 4 Episodio 9</episode-num>
-    </programme>
-    <programme start="20261210025700 -0500" stop="20261210031800 -0500" channel="WarnerChannel.gt">
-        <title lang="es">The Big Bang Theory</title>
-        <desc lang="es">Temporada 4 Episodio 10 — La hipótesis del parásito alienígena
-Amy parece estar interesada en Zach, uno de los tontos exnovios de Penny. Entretanto, Raj y Howard discuten acerca de quién de ellos sería un mejor superhéroe.</desc>
-        <episode-num system="onscreen">Temporada 4 Episodio 10</episode-num>
-    </programme>
-    <programme start="20261210031800 -0500" stop="20261210034000 -0500" channel="WarnerChannel.gt">
-        <title lang="es">The Big Bang Theory</title>
-        <desc lang="es">Temporada 4 Episodio 11 — La Liga de la Justicia: recombinación
-Los chicos se dirigen a la librería de historietas a pasar la fiesta de Año Nuevo y convencen a Penny y a Zach para que se unan a su "Liga de la Justicia".</desc>
-        <episode-num system="onscreen">Temporada 4 Episodio 11</episode-num>
-    </programme>
-    <programme start="20261210034000 -0500" stop="20261210040300 -0500" channel="WarnerChannel.gt">
-        <title lang="es">The Big Bang Theory</title>
-        <desc lang="es">Temporada 4 Episodio 12 — La utilización de los pantalones de autobús
-La amistad entre Leonard y Sheldon tomará un giro inesperado cuando Sheldon intente atribuirse la invención de una aplicación para celulares que resuelve diferentes ecuaciones que Leonard creó.</desc>
-        <episode-num system="onscreen">Temporada 4 Episodio 12</episode-num>
-    </programme>
-    <programme start="20261210040300 -0500" stop="20261210042600 -0500" channel="WarnerChannel.gt">
-        <title lang="es">The Big Bang Theory</title>
-        <desc lang="es">Temporada 4 Episodio 13 — El reemplazo del coche del amor
-En una convención científica, Bernadette se encuentra con un ex novio y ahora Howard comienza a preocuparse, pues no encuentra punto de comparación con el ex.</desc>
-        <episode-num system="onscreen">Temporada 4 Episodio 13</episode-num>
-    </programme>
-    <programme start="20261210042600 -0500" stop="20261210045000 -0500" channel="WarnerChannel.gt">
-        <title lang="es">Dos hombres y medio</title>
-        <desc lang="es">Temporada 6 Episodio 7 — La mejor locomotora que el dinero puede comprar
-Alan y Judith comienzan a verse nuevamente después de la ruptura de Judith con Herb. A su vez, Herb sigue recurriendo a Charlie para ayudar a recoger a las mujeres, y Charlie se mete con Jake al amenazar con enviarlo a la escuela militar.</desc>
-        <episode-num system="onscreen">Temporada 6 Episodio 7</episode-num>
-    </programme>
-    <programme start="20261210045000 -0500" stop="20261210051300 -0500" channel="WarnerChannel.gt">
-        <title lang="es">Dos hombres y medio</title>
-        <desc lang="es">Temporada 6 Episodio 8 — La boca de Pinocho
-La relación de un mes de Charlie amenaza con irse a pique cuando ella le pide que pase la noche en su casa. Mientras, Alan pretende castigar a Jake.</desc>
-        <episode-num system="onscreen">Temporada 6 Episodio 8</episode-num>
-    </programme>
-    <programme start="20261210051300 -0500" stop="20261210060000 -0500" channel="WarnerChannel.gt">
-        <title lang="es">All American</title>
-        <desc lang="es">Temporada 6 Episodio 12 — Draft Day
-Al acercarse el día del draft, Spencer derrocha dinero, Olivia se preocupa por la asistencia a su sesión de firma de libros y Jordan se inquieta por elegir a su padrino en esta historia que explora las relaciones y las aspiraciones.</desc>
-        <episode-num system="onscreen">Temporada 6 Episodio 12</episode-num>
-    </programme>
-    <programme start="20261210060000 -0500" stop="20261210064000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210060900 -0500" stop="20261210064900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 5 Episodio 5 — Medidas extremas
 Daniel confía en un amigo y en un amienemigo. La tensión aumenta para Miguel y Robby. Regresa una cara conocida.</desc>
         <episode-num system="onscreen">Temporada 5 Episodio 5</episode-num>
     </programme>
-    <programme start="20261210064000 -0500" stop="20261210072000 -0500" channel="WarnerChannel.gt">
-        <title lang="es">Cobra Kai</title>
-        <desc lang="es">Temporada 5 Episodio 6 — Uróboros
-Terry recluta a una experta en el camino del puño. Daniel abandona una pelea mientras que Johnny y Chozen la buscan. Kreese se enfrenta a viejos demonios en la cárcel.</desc>
-        <episode-num system="onscreen">Temporada 5 Episodio 6</episode-num>
-    </programme>
-    <programme start="20261210072000 -0500" stop="20261210083300 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210064900 -0500" stop="20261210082800 -0500" channel="WarnerChannel.gt">
         <title lang="es">Minions</title>
         <desc lang="es">Acompañado por el rebelde Stuart y el adorable Bob, Kevin emprende un emocionante viaje para conseguir una jefa a quien servir: la terrible Scarlet Overkill.</desc>
     </programme>
-    <programme start="20261210083300 -0500" stop="20261210085500 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210082800 -0500" stop="20261210085000 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 4 Episodio 15 — El factor benefactor
 Una adinerada y anciana contribuyente del instituto donde trabaja Leonard le ofrece una contribución más generosa de lo usual si este la complace sexualmente por una noche.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 15</episode-num>
     </programme>
-    <programme start="20261210085500 -0500" stop="20261210091900 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210085000 -0500" stop="20261210091300 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 4 Episodio 16 — La fórmula de la cohabitación
 Cuando Wolowitz decide llevar las cosas con Bernadette a otro nivel, debe elegir entre su novia y su madre. Mientras tanto, Leonard reestablece su relación con la hermana de Raj, Priya.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 16</episode-num>
     </programme>
-    <programme start="20261210091900 -0500" stop="20261210093900 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210091300 -0500" stop="20261210093700 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 4 Episodio 17 — La derivación de un brindis
 Cuando los chicos comienzan a pasar más tiempo en el departamento de Raj, Sheldon se percata de que Leonard se ha vuelto el centro de atención del grupo, entonces decide buscarse un nuevo grupo de amigos.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 17</episode-num>
     </programme>
-    <programme start="20261210093900 -0500" stop="20261210100300 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210093700 -0500" stop="20261210100100 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 4 Episodio 18 — La aproximación a la prestidigitación
 Leonard debe escoger entre su nueva novia, Priya, y su relación con Penny. Mientras tanto, Howard enloquece a Sheldon con un truco de magia.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 18</episode-num>
     </programme>
-    <programme start="20261210100300 -0500" stop="20261210102700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210100100 -0500" stop="20261210102500 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 4 Episodio 19 — En guerra con Zarnecki
 Cuando alguien entra ilegalmente en la cuenta para juegos en línea de Sheldon, los chicos emprenden una misión para encontrar al perpetrador.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 19</episode-num>
     </programme>
-    <programme start="20261210102700 -0500" stop="20261210105200 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210102500 -0500" stop="20261210105100 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 13 — Creo que has ofendido a Don
 Alan sigue pensando que él es el responsable del embarazo de Judith, y Charlie cree saber qué es lo que tiene a Jake tan malhumorado.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 13</episode-num>
     </programme>
-    <programme start="20261210105200 -0500" stop="20261210111400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210105100 -0500" stop="20261210111500 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 14 — David Copperfield me drogó
 Convencida de que Alan recibe un trato indiferente por parte de su familia, Melissa lo invita a vivir con ella y con su madre.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 14</episode-num>
     </programme>
-    <programme start="20261210111400 -0500" stop="20261210113700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210111500 -0500" stop="20261210113900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 15 — Me gustaría empezar por la del gato
 Charlie experimentará lo que es una terapia de pareja luego de que su novia lo acusara de falta de atención con ella.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 15</episode-num>
     </programme>
-    <programme start="20261210113700 -0500" stop="20261210120100 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210113900 -0500" stop="20261210120100 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 16 — Sólo digo que seguiría muerta en el descanso
 Charlie debe ingeniárselas para sacar a su semidesnuda cita del cuarto, cuando se entera de que Chelsea está a punto de llegar.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 16</episode-num>
     </programme>
-    <programme start="20261210120100 -0500" stop="20261210122400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210120100 -0500" stop="20261210122500 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 17 — Empa-rejados
 Charlie le dice a Chelsea que la ama, pero él no consigue la respuesta que quería. Después de una visita a la Dr. Freeman que no lo ayuda, decide que debe tomar medidas drásticas para restaurar el "equilibrio de poder".</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 17</episode-num>
     </programme>
-    <programme start="20261210122400 -0500" stop="20261210124900 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210122500 -0500" stop="20261210124900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 18 — La cabeza enorme de mi hijo
 Cuando Chelsea se enferma y Charlie tiene que encargarse de su cuidado, no puede resistir las ganas de salir corriendo y abandonar la relación.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 18</episode-num>
     </programme>
-    <programme start="20261210124900 -0500" stop="20261210132400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210124900 -0500" stop="20261210132500 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 1 Episodio 5 — Contrapeso
 Cobra Kai gana su segundo alumno. Daniel tiene un intrincado plan para vengarse de Johnny. Miguel defiende a Samantha contra Kyler durante el almuerzo.</desc>
         <episode-num system="onscreen">Temporada 1 Episodio 5</episode-num>
     </programme>
-    <programme start="20261210132400 -0500" stop="20261210153700 -0500" channel="WarnerChannel.gt">
-        <title lang="es">1917</title>
-        <desc lang="es">En lo más crudo de la Primera Guerra Mundial, dos jóvenes soldados británicos, Schofield y Blake reciben una misión aparentemente imposible.</desc>
+    <programme start="20261210132500 -0500" stop="20261210153300 -0500" channel="WarnerChannel.gt">
+        <title lang="es">La odisea de los giles</title>
+        <desc lang="es">En tiempos del infame corralito argentino, los vecinos de un pequeño pueblo de la provincia de Buenos Aires trazan un plan para recuperar el dinero que perdieron a manos de un gerente bancario y un abogado corrupto.</desc>
     </programme>
-    <programme start="20261210153700 -0500" stop="20261210174700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210153300 -0500" stop="20261210174200 -0500" channel="WarnerChannel.gt">
         <title lang="es">Jack Reacher: sin regreso</title>
         <desc lang="es">La Mayor Susan Turner, líder de la antigua unidad militar de Reacher, es falsamente acusada de traición. Jack Reacher tendrá que sacarla de prisión y descubrir la verdad detrás de una conspiración gubernamental para salvar sus vidas.</desc>
     </programme>
-    <programme start="20261210174700 -0500" stop="20261210195400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210174200 -0500" stop="20261210195100 -0500" channel="WarnerChannel.gt">
         <title lang="es">GI Joe: el origen de Cobra</title>
         <desc lang="es">Un equipo militar secreto conocido como G.I. Joe lucha por detener a un psicópata fabricante de armas, que quiere tomar el control del mundo a través de la destrucción de algunas de sus más importantes ciudades.</desc>
     </programme>
-    <programme start="20261210195400 -0500" stop="20261210220000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210195100 -0500" stop="20261210220000 -0500" channel="WarnerChannel.gt">
         <title lang="es">Megalodón 2: El gran abismo</title>
         <desc lang="es">Un equipo de investigación inicia una misión que va a explorar las profundidades más abismales del mar. Pero su viaje se convierte en caos cuando un operativo los obliga a librar una batalla de alto riesgo por la supervivencia.</desc>
     </programme>
-    <programme start="20261210220000 -0500" stop="20261211001500 -0500" channel="WarnerChannel.gt">
+    <programme start="20261210220000 -0500" stop="20261211001400 -0500" channel="WarnerChannel.gt">
         <title lang="es">El justiciero 2</title>
         <desc lang="es">Robert McCall se entera de que una de sus amigas, Susan, ha sido asesinada. McCall decide volver a sus viejos métodos y buscar, encontrar y castigar a los perpetradores.</desc>
     </programme>
-    <programme start="20261211001500 -0500" stop="20261211003700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211001400 -0500" stop="20261211003800 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 4 Episodio 14 — El catalizador de actores
 Sheldon ahora es profesor y le pedirá a Penny que le dé algunas clases de actuación a fin de convertirse en un mejor maestro. Por otro lado, Raj tiene fantasías con Bernadette.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 14</episode-num>
     </programme>
-    <programme start="20261211003700 -0500" stop="20261211010000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211003800 -0500" stop="20261211010000 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 4 Episodio 15 — El factor benefactor
 Una adinerada y anciana contribuyente del instituto donde trabaja Leonard le ofrece una contribución más generosa de lo usual si este la complace sexualmente por una noche.</desc>
@@ -1646,65 +1588,77 @@ Una adinerada y anciana contribuyente del instituto donde trabaja Leonard le ofr
 Cuando Wolowitz decide llevar las cosas con Bernadette a otro nivel, debe elegir entre su novia y su madre. Mientras tanto, Leonard reestablece su relación con la hermana de Raj, Priya.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 16</episode-num>
     </programme>
-    <programme start="20261211012300 -0500" stop="20261211014500 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211012300 -0500" stop="20261211014600 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 4 Episodio 17 — La derivación de un brindis
 Cuando los chicos comienzan a pasar más tiempo en el departamento de Raj, Sheldon se percata de que Leonard se ha vuelto el centro de atención del grupo, entonces decide buscarse un nuevo grupo de amigos.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 17</episode-num>
     </programme>
-    <programme start="20261211014500 -0500" stop="20261211020700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211014600 -0500" stop="20261211020900 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 4 Episodio 18 — La aproximación a la prestidigitación
 Leonard debe escoger entre su nueva novia, Priya, y su relación con Penny. Mientras tanto, Howard enloquece a Sheldon con un truco de magia.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 18</episode-num>
     </programme>
-    <programme start="20261211020700 -0500" stop="20261211023000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211020900 -0500" stop="20261211023200 -0500" channel="WarnerChannel.gt">
         <title lang="es">The Big Bang Theory</title>
         <desc lang="es">Temporada 4 Episodio 19 — En guerra con Zarnecki
 Cuando alguien entra ilegalmente en la cuenta para juegos en línea de Sheldon, los chicos emprenden una misión para encontrar al perpetrador.</desc>
         <episode-num system="onscreen">Temporada 4 Episodio 19</episode-num>
     </programme>
-    <programme start="20261211023000 -0500" stop="20261211025300 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211023200 -0500" stop="20261211025600 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 13 — Creo que has ofendido a Don
 Alan sigue pensando que él es el responsable del embarazo de Judith, y Charlie cree saber qué es lo que tiene a Jake tan malhumorado.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 13</episode-num>
     </programme>
-    <programme start="20261211025300 -0500" stop="20261211031500 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211025600 -0500" stop="20261211031900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 14 — David Copperfield me drogó
 Convencida de que Alan recibe un trato indiferente por parte de su familia, Melissa lo invita a vivir con ella y con su madre.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 14</episode-num>
     </programme>
-    <programme start="20261211031500 -0500" stop="20261211033700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211031900 -0500" stop="20261211034200 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 15 — Me gustaría empezar por la del gato
 Charlie experimentará lo que es una terapia de pareja luego de que su novia lo acusara de falta de atención con ella.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 15</episode-num>
     </programme>
-    <programme start="20261211033700 -0500" stop="20261211035900 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211034200 -0500" stop="20261211040400 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 16 — Sólo digo que seguiría muerta en el descanso
 Charlie debe ingeniárselas para sacar a su semidesnuda cita del cuarto, cuando se entera de que Chelsea está a punto de llegar.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 16</episode-num>
     </programme>
-    <programme start="20261211035900 -0500" stop="20261211042100 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211040400 -0500" stop="20261211042600 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 17 — Empa-rejados
 Charlie le dice a Chelsea que la ama, pero él no consigue la respuesta que quería. Después de una visita a la Dr. Freeman que no lo ayuda, decide que debe tomar medidas drásticas para restaurar el "equilibrio de poder".</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 17</episode-num>
     </programme>
-    <programme start="20261211042100 -0500" stop="20261211044200 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211042600 -0500" stop="20261211044900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Dos hombres y medio</title>
         <desc lang="es">Temporada 6 Episodio 18 — La cabeza enorme de mi hijo
 Cuando Chelsea se enferma y Charlie tiene que encargarse de su cuidado, no puede resistir las ganas de salir corriendo y abandonar la relación.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 18</episode-num>
     </programme>
-    <programme start="20261211044200 -0500" stop="20261211060000 -0500" channel="WarnerChannel.gt">
+    <programme start="20261211044900 -0500" stop="20261211053400 -0500" channel="WarnerChannel.gt">
         <title lang="es">All American</title>
         <desc lang="es">Temporada 6 Episodio 13 — Victory Lap
 Layla y Jordan se preparan para el día de su boda, Spencer deja de lado el draft de la NFL y Patience tiene una oportunidad.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261211053400 -0500" stop="20261211054800 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Hollywood One on One</title>
+        <desc lang="es">Episodio 64
+Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
+        <episode-num system="onscreen">Episodio 64</episode-num>
+    </programme>
+    <programme start="20261211054800 -0500" stop="20261211060000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Hollywood One on One</title>
+        <desc lang="es">Episodio 63
+Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
+        <episode-num system="onscreen">Episodio 63</episode-num>
     </programme>
     <programme start="20261211060000 -0500" stop="20261211063800 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
@@ -2162,13 +2116,13 @@ Jake espera poder reconquistar el corazón de Celeste componiéndole canciones d
 Es el comienzo de un nuevo año escolar y Spencer y Jordan son oficialmente elegibles para ingresar al draft de la NFL.</desc>
         <episode-num system="onscreen">Temporada 6 Episodio 1</episode-num>
     </programme>
-    <programme start="20261214060000 -0500" stop="20261214062700 -0500" channel="WarnerChannel.gt">
+    <programme start="20261214060000 -0500" stop="20261214062500 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 1 Episodio 3 — Esqueleto
 Miguel ayuda a Johnny a anunciar Cobra Kai en la web. Daniel acepta ser chaperón en el baile de Halloween para poder vigilar a su hija.</desc>
         <episode-num system="onscreen">Temporada 1 Episodio 3</episode-num>
     </programme>
-    <programme start="20261214062700 -0500" stop="20261214065400 -0500" channel="WarnerChannel.gt">
+    <programme start="20261214062500 -0500" stop="20261214065400 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 1 Episodio 4 — Cobra Kai nunca muere
 Robbie está en problemas con su padre. Johnny planea cerrar Cobra Kai después de que Miguel se lesione. La relación de Samantha y Kyler toca fondo. Una valla publicitaria destrozada crea tensión para Daniel.</desc>
@@ -2348,21 +2302,35 @@ Charlie y Chelsea vuelven a estar juntos por una noche, lo que deja a Charlie cr
 Charlie se reencuentra con Gail, la mejor amiga de Chelsea. Más adelante, Alan causará un efecto totalmente inesperado en una de sus pacientes.</desc>
         <episode-num system="onscreen">Temporada 7 Episodio 18</episode-num>
     </programme>
-    <programme start="20261215042200 -0500" stop="20261215060000 -0500" channel="WarnerChannel.gt">
-        <title lang="es">Warner Series Block</title>
-        <desc lang="es">Disfruta de series de renombre internacional, con los mejores actores y los episodios más divertidos.</desc>
+    <programme start="20261215042200 -0500" stop="20261215050600 -0500" channel="WarnerChannel.gt">
+        <title lang="es">All American</title>
+        <desc lang="es">Temporada 6 Episodio 2 — Public Service Announcement
+A medida que el equipo se dirige a su primer partido de fútbol de la temporada, la creciente obsesión de los medios con Spencer comienza a afectarlo; Olivia se sincera con Jordan y Laura sobre lo que ha estado trabajando.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 2</episode-num>
     </programme>
-    <programme start="20261215060000 -0500" stop="20261215063300 -0500" channel="WarnerChannel.gt">
+    <programme start="20261215050600 -0500" stop="20261215052900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
-        <desc lang="es">Temporada 1 Episodio 6 — Temblor
-La clase del dojo de Johnny atrae a un grupo de inadaptados mientras su hijo Robby, que alberga motivos ocultos, consigue un nuevo trabajo.</desc>
-        <episode-num system="onscreen">Temporada 1 Episodio 6</episode-num>
+        <desc lang="es">Temporada 1 Episodio 3 — Esqueleto
+Miguel ayuda a Johnny a anunciar Cobra Kai en la web. Daniel acepta ser chaperón en el baile de Halloween para poder vigilar a su hija.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 3</episode-num>
     </programme>
-    <programme start="20261215063300 -0500" stop="20261215070600 -0500" channel="WarnerChannel.gt">
+    <programme start="20261215052900 -0500" stop="20261215060000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 1 Episodio 4 — Cobra Kai nunca muere
+Robbie está en problemas con su padre. Johnny planea cerrar Cobra Kai después de que Miguel se lesione. La relación de Samantha y Kyler toca fondo. Una valla publicitaria destrozada crea tensión para Daniel.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261215060000 -0500" stop="20261215063500 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 1 Episodio 5 — Contrapeso
 Cobra Kai gana su segundo alumno. Daniel tiene un intrincado plan para vengarse de Johnny. Miguel defiende a Samantha contra Kyler durante el almuerzo.</desc>
         <episode-num system="onscreen">Temporada 1 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261215063500 -0500" stop="20261215070600 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 1 Episodio 6 — Temblor
+La clase del dojo de Johnny atrae a un grupo de inadaptados mientras su hijo Robby, que alberga motivos ocultos, consigue un nuevo trabajo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 6</episode-num>
     </programme>
     <programme start="20261215070600 -0500" stop="20261215082900 -0500" channel="WarnerChannel.gt">
         <title lang="es">Nanny McPhee, la nana mágica</title>
@@ -2459,5 +2427,209 @@ Johnny prepara a sus estudiantes de Cobra Kai para el próximo Torneo de Karate 
         <desc lang="es">Temporada 5 Episodio 20 — La disfunción del transportador
 Penny le compra a Sheldon y Leonard un teletransportador de juguete de Star Trek de 1975. Por su parte, ante la perspectiva de asistir a la boda de Howard solo, Raj le pide a sus padres que lo ayuden a encontrar una chica para él.</desc>
         <episode-num system="onscreen">Temporada 5 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261216000800 -0500" stop="20261216003000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 5 Episodio 21 — La excitación de Hawking
+Cuando Wolowitz es asignado a trabajar con el renombrado científico Stephen Hawking, Sheldon está dispuesto a hacer lo que sea por conocer a su héroe.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 21</episode-num>
+    </programme>
+    <programme start="20261216003000 -0500" stop="20261216005400 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 5 Episodio 22 — La convergencia del macho solitario
+Los planes de matrimonio de Howard se ponen en riesgo después de que los chicos y Will Wheaton le organizan una despedida de soltero.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261216005400 -0500" stop="20261216011600 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 5 Episodio 23 — La aceleración del lanzamiento
+Cuando la NASA cambia la fecha de salida para la misión de Howard y sus planes de boda se ponen en riesgo, se ve forzado a enfrentar sus miedos hacia el padre de Bernadette.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 23</episode-num>
+    </programme>
+    <programme start="20261216011600 -0500" stop="20261216013900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 5 Episodio 24 — La reflexión de la cuenta atrás
+Howard Wolowitz está en la cápsula Soyuz a la espera del despegue hacia la Estación Espacial Internacional. Nervioso, comienza a reflexionar sobre el último par de días, y revela su casamiento con Bernadette antes de irse.</desc>
+        <episode-num system="onscreen">Temporada 5 Episodio 24</episode-num>
+    </programme>
+    <programme start="20261216013900 -0500" stop="20261216020200 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 1 — La variable de la cita nocturna
+Raj rompe el segundo aniversario de Sheldon y Amy e interfiere en la relación de Leonard y Penny. Mientras tanto, Howard se ve atrapado en medio de una discusión entre Bernadette y su madre.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261216020200 -0500" stop="20261216022200 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 7 Episodio 19 — Keith Moon estará vomitando en su tumba
+Alan se topa con un conflicto de intereses cuando la mala influencia del nuevo amigo de Jake se contrapone con lo increíblemente sexy que es su madre.</desc>
+        <episode-num system="onscreen">Temporada 7 Episodio 19</episode-num>
+    </programme>
+    <programme start="20261216022200 -0500" stop="20261216024400 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 7 Episodio 20 — Se llamaba Magoo
+Mientras planea una noche íntima con Lyndsay en el hotel, Charlie intentará diferentes tácticas para obtener esa "sensación de tener novia".</desc>
+        <episode-num system="onscreen">Temporada 7 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261216024400 -0500" stop="20261216030700 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 7 Episodio 21 — Un blandiblu empalmado
+Ahora que Charlie perdió su licencia de conducir, Jake se ha convertido en su chofer personal. Más adelante, Alan tiene intenciones de asistir a la fiesta de cumpleaños de Chelsea.</desc>
+        <episode-num system="onscreen">Temporada 7 Episodio 21</episode-num>
+    </programme>
+    <programme start="20261216030700 -0500" stop="20261216032900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 7 Episodio 22 — Esto no va a acabar bien
+A Charlie le suspenden su licencia de conducir y se sentirá humillado al tener que ser transportado a todas partes por su sobrino.</desc>
+        <episode-num system="onscreen">Temporada 7 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261216032900 -0500" stop="20261216035200 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 8 Episodio 1 — Orgía es con seis
+Jake se muda con su madre cuando descubre que Alan está saliendo con la madre de Eldridge. Mientras tanto, Charlie decide frenar un poco sus hábitos de bebida.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261216035200 -0500" stop="20261216041500 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 8 Episodio 2 — Una botella de vino y un taladro
+Charlie hace lo imposible para convencer a Alan de que acepte la oferta de Lyndsey de vivir juntos.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261216041500 -0500" stop="20261216045700 -0500" channel="WarnerChannel.gt">
+        <title lang="es">All American</title>
+        <desc lang="es">Temporada 6 Episodio 3 — Business Is Business
+La tensión aumenta en el campo entre Spencer y Jordan. Olivia lidia con las consecuencias emocionales de ahondar demasiado en el pasado.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261216045700 -0500" stop="20261216053200 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 1 Episodio 5 — Contrapeso
+Cobra Kai gana su segundo alumno. Daniel tiene un intrincado plan para vengarse de Johnny. Miguel defiende a Samantha contra Kyler durante el almuerzo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261216053200 -0500" stop="20261216060000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 1 Episodio 6 — Temblor
+La clase del dojo de Johnny atrae a un grupo de inadaptados mientras su hijo Robby, que alberga motivos ocultos, consigue un nuevo trabajo.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261216060000 -0500" stop="20261216063100 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 1 Episodio 7 — All Valley
+Cuando Johnny se entera de que Cobra Kai está excluido del Torneo All Valley, se enfrenta al Ayuntamiento. Miguel invita a salir a Samantha. Robbie toma lecciones de Daniel, justo cuando sus amigos planean un atraco de LaRusso Auto.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261216063100 -0500" stop="20261216070200 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 1 Episodio 8 — Muda
+Johnny prepara a sus estudiantes de Cobra Kai para el próximo Torneo de Karate de All Valley y, a su vez, se siente inspirado para limpiar su vida. Daniel aún desconoce los antecedentes de su nuevo alumno.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261216070200 -0500" stop="20261216084400 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cenicienta</title>
+        <desc lang="es">Cenicienta es un musical moderno, con un lado atrevido, del clásico cuento de hadas. La ambiciosa protagonista tiene sueños y con la ayuda de su fabulosa Hada Madrina, persevera para cumplirlos.</desc>
+    </programme>
+    <programme start="20261216084400 -0500" stop="20261216090700 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 2 — La fluctuación del desacople
+Cuando Sheldon se entera de que Penny piensa terminar con Leonard, trata de intervenir. Mientras tanto, Howard se convierte en el objetivo de otros astronautas en el espacio.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261216090700 -0500" stop="20261216092900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 3 — La observación del Bosón de Higgs
+Mientras la presión de vivir en el espacio comienza a hacer estragos en Howard, Amy se siente amenzada cuando Sheldon contrata a una joven asistente, Alex.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261216092900 -0500" stop="20261216095200 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 4 — Minimizando la reentrada
+Después de su largo viaje por el espacio, Howard regresa a la Tierra y espera una gran bienvenida de sus amigos, pareja y familiares pero, de alguna manera, todos se encuentran ocupados y lo dejan de lado.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261216095200 -0500" stop="20261216101400 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 5 — La excitación holográfica
+Los chicos celebran Halloween en la tienda de cómics de Stuart. Mientras tanto, Leonard y Penny descubren una nueva chispa en su relación cuando él la seduce con la ayuda de la ciencia.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261216101400 -0500" stop="20261216103700 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 6 — La aniquilación del extracto
+La amistad de Sheldon con el renombrado científico Stephen Hawking se ve amenazada por un juego de "Words with Friends", mientras Penny se inscribe secretamente a una clase en la escuela local.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261216103700 -0500" stop="20261216110100 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 7 — La configuración de la cohabitación
+Presionado por Bernadette, Howard accede a mudarse de casa de su madre. Mientras tanto, Sheldon, quien se encuentra en medio de un problema entre su "novia" Amy y su buen amigo Wil Wheaton, pide consejo a Penny.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261216110100 -0500" stop="20261216112600 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 8 Episodio 3 — Un cáctus relleno de pudín
+Aunque Alan aceptó la invitación de Lyndsey de vivir juntos, ocasionalmente sigue usando la casa de Charlie para pasar un rato alocado con Melissa.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261216112600 -0500" stop="20261216115000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 8 Episodio 4 — Golfas, golfas, golfas
+Charlie recibe más inquilinos indeseados cuando Alan se las arregle para quemar la casa de Lyndsey.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261216115000 -0500" stop="20261216121300 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 8 Episodio 5 — El inmortal Billy Joel
+Mientras Charlie está inhabilitado debido a su cirugía plástica, Alan está gozando de lo lindo haciéndose pasar por su hermano.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261216121300 -0500" stop="20261216123600 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 8 Episodio 6 — Vibrando con tu mágico error
+Charlie no haya qué hacer cuando descubre que la chica de su cita es cuatro años mayor que él. Alan, por su lado, usará su imaginación para consumir -antes de que expiren- las pastillas "azules" que tanto lo hacen disfrutar.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261216123600 -0500" stop="20261216125900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 8 Episodio 7 — La gazeta de la perra loca
+La nueva novia de Charlie no puede soportar el acoso de Rose. Ahora, Charlie deberá tomar una decisión.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261216125900 -0500" stop="20261216132300 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 8 Episodio 8 — Primavera en un palito
+Charlie y Alan intentan conectar a su madre con Russell, el farmacéutico.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261216132300 -0500" stop="20261216135700 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 1 Episodio 9 — Diferentes pero iguales
+Las acciones imprudentes de Louie obligan a Johnny y Daniel a irse al pasado. Los estudiantes de Cobra Kai planean vengarse de los niños populares. Mientras, Miguel se impacienta con Samantha.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261216135700 -0500" stop="20261216162800 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Hulk</title>
+        <desc lang="es">El Dr. Bruce Banner fue víctima de un accidente que lo expuso a radiación, provocando que albergue en su interior una poderosa bestia. Incomprendido y perseguido por el ejército, él intentara detener los planes desquiciados de su padre.</desc>
+    </programme>
+    <programme start="20261216162800 -0500" stop="20261216182200 -0500" channel="WarnerChannel.gt">
+        <title lang="es">El Grinch</title>
+        <desc lang="es">Cuando el Grinch, un ogro que odia la Navidad, decide robarse los regalos, conoce a una niña que tampoco siente el espíritu navideño. Ambos tienen muchas cosas en común y juntos van a descubrirlas.</desc>
+    </programme>
+    <programme start="20261216182200 -0500" stop="20261216200600 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Regreso del todopoderoso</title>
+        <desc lang="es">Evan Baxter es el nuevo candidato escogido por Dios para cumplir una sagrada misión: construir un arca. Su familia no comprende si Evan sufre la crisis de los cuarenta o si realmente ha descubierto algo de proporciones bíblicas.</desc>
+    </programme>
+    <programme start="20261216200600 -0500" stop="20261216220000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">El profesor chiflado</title>
+        <desc lang="es">Sherman Klump es un profesor universitario y un respetable bioquímico. También sufre de un sobrepeso que reduce sus parejas a cero. Sin embargo, gracias a su último proyecto, una pócima para perder peso, se convierte en un apuesto seductor.</desc>
+    </programme>
+    <programme start="20261216220000 -0500" stop="20261216233900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Mentiroso, mentiroso</title>
+        <desc lang="es">Fletcher es un abogado embaucador y mentiroso que antepone las cuestiones laborales por encima de su hijo Max. Sus problemas comenzarán cuando el niño pida, como deseo de cumpleaños, que su padre no pueda decir ninguna mentira por 24 horas.</desc>
+    </programme>
+    <programme start="20261216233900 -0500" stop="20261217000400 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 2 — La fluctuación del desacople
+Cuando Sheldon se entera de que Penny piensa terminar con Leonard, trata de intervenir. Mientras tanto, Howard se convierte en el objetivo de otros astronautas en el espacio.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 2</episode-num>
     </programme>
 </tv>
