@@ -1784,26 +1784,6 @@ Por alguna extraña razón, Alan le sugiere a Chelsea que se someta a una cirug�
         <title lang="es">Harry Potter y el misterio del príncipe</title>
         <desc lang="es">Harry inicia el sexto curso en Hogwarts en medio de terribles acontecimientos que asolan Inglaterra. Elegido capitán del equipo de Quidditch, los exámenes y las chicas ocupan todo su tiempo. Sin embargo, la tranquilidad le durará poco.</desc>
     </programme>
-    <programme start="20261213004700 -0500" stop="20261213031500 -0500" channel="WarnerChannel.gt">
-        <title lang="es">Harry Potter y las reliquias de la muerte - Parte 1</title>
-        <desc lang="es">El poder de Voldemort se hace más fuerte. Ahora tiene control sobre el Ministerio de Magia y Hogwarts. Harry, Ron y Hermione deciden terminar el trabajo de Dumbledore y encontrar los Horrocruxes, y así derrotar al Señor Tenebroso.</desc>
-    </programme>
-    <programme start="20261213031500 -0500" stop="20261213052200 -0500" channel="WarnerChannel.gt">
-        <title lang="es">Harry Potter y las reliquias de la muerte - Parte 2</title>
-        <desc lang="es">Harry tendrá que recuperar la espada de Gryffindor para destruir los Horrocruxes. Las Reliquias de la muerte podrían darle a Voldemort el poder definitivo. El futuro de Harry incluye una última misión: la batalla final contra su enemigo.</desc>
-    </programme>
-    <programme start="20261213052200 -0500" stop="20261213054500 -0500" channel="WarnerChannel.gt">
-        <title lang="es">Obreros milagrosos</title>
-        <desc lang="es">Temporada 1 Episodio 1 — 2 semanas
-Para evitar la destrucción de la Tierra, Craig, un ángel de bajo nivel responsable de manejar todas las oraciones de la humanidad, y su compañero Eliza deben responder a una oración aparentemente imposible.</desc>
-        <episode-num system="onscreen">Temporada 1 Episodio 1</episode-num>
-    </programme>
-    <programme start="20261213054500 -0500" stop="20261213060000 -0500" channel="WarnerChannel.gt">
-        <title lang="es">Hollywood One on One</title>
-        <desc lang="es">Episodio 58
-Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos.</desc>
-        <episode-num system="onscreen">Episodio 58</episode-num>
-    </programme>
     <programme start="20261213060000 -0500" stop="20261213061700 -0500" channel="WarnerChannel.gt">
         <title lang="es">Hollywood One on One</title>
         <desc lang="es">Episodio 49
@@ -2790,5 +2770,111 @@ A raíz de la victoria de Cobra Kai en el Campeonato de Karate Sub 18 All Valley
     <programme start="20261218220000 -0500" stop="20261219002700 -0500" channel="WarnerChannel.gt">
         <title lang="es">El francotirador</title>
         <desc lang="es">Chris Kyle es un francotirador norteamericano que fue enviado a Irak con la misión de proteger a sus compañeros. Su precisión milimétrica salvó incontables vidas en el campo de batalla, por lo que ganó el apodo de Leyenda.</desc>
+    </programme>
+    <programme start="20261219002700 -0500" stop="20261219022100 -0500" channel="WarnerChannel.gt">
+        <title lang="es">12 horas para sobrevivir: El año de la elección</title>
+        <desc lang="es">Años después de perdonar al hombre que mató a su hijo, el ex sargento de la policía Barnes se ha convertido en jefe de seguridad de la senadora Charlie Roan, candidata presidencial que impulsa la idea de suprimir La Purga anual.</desc>
+    </programme>
+    <programme start="20261219022100 -0500" stop="20261219024100 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 14 — La inversión Cooper-Kripke
+Howard y Raj ordenan figuras de acción con rasgos similares a ellos. Mientras, Sheldon debe unirse a su némesis de la universidad, Barry Kripke, para trabajar en una investigación que podría acercarlo al premio Nobel.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 14</episode-num>
+    </programme>
+    <programme start="20261219024100 -0500" stop="20261219030300 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 15 — La segmentación de los finales desvelados
+Cuando Sheldon y Leonard se pelean, las vidas de Penny y Amy se ven afectadas. Mientras tanto, Raj se hace cargo de la Sra. Wolowitz cuando Howard está de viaje.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 15</episode-num>
+    </programme>
+    <programme start="20261219030300 -0500" stop="20261219032600 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 16 — La prueba tangible del afecto
+Cuando los chicos tratan de regarle algo significativo en el Día de San Valentín a sus parejas, Raj y Stuart organizan una solitaria fiesta en la tienda de cómics.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 16</episode-num>
+    </programme>
+    <programme start="20261219032600 -0500" stop="20261219034700 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 17 — El aislamiento del monstruo
+Después de una cita donde todo sale mal, Raj jura nunca más salir de su departamento. Mientras tanto, Penny termina impresionando a Sheldon con sus capacidades histriónicas.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261219034700 -0500" stop="20261219040600 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 18 — La implementación de la obligación contractual
+Leonard, Sheldon y Howard intentan apoyar la causa femenina dentro de las ciencias, hablando con estudiantes de escuela, inspirándolas a tomar esa carrera, mientras tanto, Raj planea su cita con Lucy.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 18</episode-num>
+    </programme>
+    <programme start="20261219040600 -0500" stop="20261219042700 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 6 Episodio 19 — La reconfiguración del armario
+¿Abrir o no abrir? Cuando Howard encuentra una carta de su padre, se ve forzado a enfrentar su pasado. Por su parte, Leonard y Penny hacen una fiesta de cóctel para "adultos" en el departamento.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 19</episode-num>
+    </programme>
+    <programme start="20261219042700 -0500" stop="20261219045100 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 8 Episodio 15 — Tres zorras y un sándwich Filadelfia
+Rose continuará 'engañando a su marido' con Charlie. Alan, por su parte, encuentra ciertos cambios en su consultorio.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 15</episode-num>
+    </programme>
+    <programme start="20261219045100 -0500" stop="20261219051000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 8 Episodio 16 — El puñetero cura
+Rose descubre un fraude perpetrado por Alan y Alan a cambio, descubre a "Manny", el maniquí que está "casado" con Rose. Mientras, Charlie está ávido por compartir unos momentos a solas con Rose.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 16</episode-num>
+    </programme>
+    <programme start="20261219051000 -0500" stop="20261219060000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">All American</title>
+        <desc lang="es">Temporada 6 Episodio 6 — Connection
+Spencer y Olivia lidian con sus problemas, Jordan hace un descubrimiento inesperado sobre Layla y Laura le da noticias difíciles a Coop.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261219060000 -0500" stop="20261219063000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 2 Episodio 4 — La hora de la verdad
+Daniel se esfuerza por enseñar a un nuevo alumno. Mientras tanto, los estudiantes de Cobra Kai libran la guerra en el dojo Miyagi.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261219063000 -0500" stop="20261219070000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 2 Episodio 3 — Hielo y fuego
+Daniel hace todo lo posible en un esfuerzo por reclutar nuevos estudiantes para Miyagi-Do Karate. Johnny reflexiona sobre algunas de las principales relaciones de su vida y responde a los esfuerzos promocionales de Daniels con los suyos.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261219070000 -0500" stop="20261219071900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 1 Episodio 9 — Fase uno: completa
+Charlie quiere dejar a una amiga a la que Jake se ha unido. Mientras tanto, Alan y Rose se unen en un juego de Scrabble.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261219071900 -0500" stop="20261219074000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 1 Episodio 10 — Feliz Día de Acción de Gracias
+Cuando Charlie se entera que Lisa, su ex-novia favorita, se casa, desesperadamente trata de probarle que se ha convertido en mejor hombre de familia que su novio, a pesar de su incapacidad de comprometerse con ella.</desc>
+        <episode-num system="onscreen">Temporada 1 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261219074000 -0500" stop="20261219093800 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Golpe bajo: el juego final</title>
+        <desc lang="es">Paul Crewe, un jugador de fútbol americano, y Nate Scarboro, entrenador y antiguo campeón, se encuentran cumpliendo condena en la misma prisión. Juntos deciden formar un equipo que juegue contra los guardias de la cárcel.</desc>
+    </programme>
+    <programme start="20261219093800 -0500" stop="20261219122400 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Duna</title>
+        <desc lang="es">Paul Atreides, un joven brillante y talentoso, debe viajar a Arrakis, también llamado "Dune", que se ha convertido en el planeta más importante del universo. Su misión: asegurar el futuro de su familia y su pueblo.</desc>
+    </programme>
+    <programme start="20261219122400 -0500" stop="20261219152300 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Duna - Parte dos</title>
+        <desc lang="es">En su travesía mítica, Paul Atreides se alía con Chani y los fremen en busca de venganza y decide luchar por impedir un futuro terrible que solo él puede prever.</desc>
+    </programme>
+    <programme start="20261219152300 -0500" stop="20261219183800 -0500" channel="WarnerChannel.gt">
+        <title lang="es">El señor de los anillos: La comunidad del anillo</title>
+        <desc lang="es">El Señor Oscuro Saurón ordenó a los Elfos que forjaran Grandes Anillos de Poder para los reyes Elfos, los Señores Enanos, y los Hombres Mortales. Pero también forjó, en secreto, el Anillo Único, que puede esclavizar toda la Tierra Media.</desc>
+    </programme>
+    <programme start="20261219183800 -0500" stop="20261219220000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">El señor de los anillos: Las dos torres</title>
+        <desc lang="es">Los miembros de la Comunidad del Anillo han tomado caminos distintos. Frodo y Sam continúan hacia las tierras de Mordor, mientras que sus antiguos compañeros logran nuevas alianzas para frenar el ascenso de las tropas de Saruman.</desc>
+    </programme>
+    <programme start="20261219220000 -0500" stop="20261220013900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">El señor de los anillos: El retorno del rey - Edición extendida</title>
+        <desc lang="es">La batalla final por la Tierra Media comienza. Frodo y Sam, guiados por Gollum, continúan la peligrosa misión a los fuegos del Monte Doom para destruir el Anillo. Aragorn batalla contra el creciente poder de Sauron.</desc>
     </programme>
 </tv>
