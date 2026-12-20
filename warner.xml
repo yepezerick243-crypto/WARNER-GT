@@ -2438,46 +2438,6 @@ Un especial sobre el detrás de escena de la película Dune: Parte tres, de Deni
         <title lang="es">El señor de los anillos: El retorno del rey</title>
         <desc lang="es">La paranoia y la sospecha aumentan entre Frodo, Sam y Golum a medida que continúan su oscuro viaje hacia el Monte del Destino, el lugar donde se debe destruir el Anillo Único de una vez por todas.</desc>
     </programme>
-    <programme start="20261220013500 -0500" stop="20261220032700 -0500" channel="WarnerChannel.gt">
-        <title lang="es">La monja 2</title>
-        <desc lang="es">Corre el año 1956 y la hermana Irene sirve en un convento de Italia. El cardenal la busca para investigar una serie de fallecimientos en toda Europa, por lo cual la joven deberá enfrentarse nuevamente a Valak, la Monja Demonio.</desc>
-    </programme>
-    <programme start="20261220032700 -0500" stop="20261220034700 -0500" channel="WarnerChannel.gt">
-        <title lang="es">The Big Bang Theory</title>
-        <desc lang="es">Temporada 6 Episodio 20 — La turbulencia de la permanencia
-¡Que comience la batalla! Leonard, Sheldon y Raj luchan por poder en la universidad y la competencia se enardece cuando las chican entran al juego.</desc>
-        <episode-num system="onscreen">Temporada 6 Episodio 20</episode-num>
-    </programme>
-    <programme start="20261220034700 -0500" stop="20261220040800 -0500" channel="WarnerChannel.gt">
-        <title lang="es">The Big Bang Theory</title>
-        <desc lang="es">Temporada 6 Episodio 21 — La alternativa de la finalización
-Después de que uno de sus programas de TV fuera cancelado demasiado pronto, Sheldon se siente perdido, así que Amy lo ayuda a conducir su necesidad compulsiva trabajando con su cerebro.</desc>
-        <episode-num system="onscreen">Temporada 6 Episodio 21</episode-num>
-    </programme>
-    <programme start="20261220040800 -0500" stop="20261220043100 -0500" channel="WarnerChannel.gt">
-        <title lang="es">The Big Bang Theory</title>
-        <desc lang="es">Temporada 6 Episodio 22 — La resurgencia del protón
-Leonard y Sheldon contratan al Profesor Proton, el anfitrión de su programa favorito de la infancia, para que actúe para ellos. Raj deja a su perro con Howard y Bernadette.</desc>
-        <episode-num system="onscreen">Temporada 6 Episodio 22</episode-num>
-    </programme>
-    <programme start="20261220043100 -0500" stop="20261220045200 -0500" channel="WarnerChannel.gt">
-        <title lang="es">The Big Bang Theory</title>
-        <desc lang="es">Temporada 6 Episodio 23 — El potencial del conjuro de amor
-Cuando el viaje de las chicas a Las Vegas se suspende, los chicos las invitan a una noche de Dungeons &amp; Dragons que hace que la relación entre Sheldon y Amy tome un giro inesperado.</desc>
-        <episode-num system="onscreen">Temporada 6 Episodio 23</episode-num>
-    </programme>
-    <programme start="20261220045200 -0500" stop="20261220051500 -0500" channel="WarnerChannel.gt">
-        <title lang="es">The Big Bang Theory</title>
-        <desc lang="es">Temporada 6 Episodio 24 — La reacción de la despedida
-Leonard recibe una interesante propuesta para viajar al mar del norte a realizar un experimento de física. Esto impacta fuertemente a Penny y a Sheldon. Por su parte, Raj presiona demasiado a Lucy para avanzar en su relación.</desc>
-        <episode-num system="onscreen">Temporada 6 Episodio 24</episode-num>
-    </programme>
-    <programme start="20261220051500 -0500" stop="20261220060000 -0500" channel="WarnerChannel.gt">
-        <title lang="es">All American</title>
-        <desc lang="es">Temporada 6 Episodio 7 — Passin' Me By
-Es Nochevieja y Spencer y Olivia están decididos a celebrar el año nuevo juntos a pesar de varias interrupciones; Jordan recibe consejos sobre cómo abordar un tema delicado con Layla; Patience es llevada al límite.</desc>
-        <episode-num system="onscreen">Temporada 6 Episodio 7</episode-num>
-    </programme>
     <programme start="20261220060000 -0500" stop="20261220063400 -0500" channel="WarnerChannel.gt">
         <title lang="es">Cobra Kai</title>
         <desc lang="es">Temporada 2 Episodio 5 — Darlo todo
@@ -3523,5 +3483,209 @@ Johnny va a dar un paseo con unos viejos amigos. Mientras tanto, Kreese continú
         <desc lang="es">Temporada 8 Episodio 8 — La equivalencia del baile del instituto
 Cuando las chicas descubren que ninguno de los muchachos asistió a su graduación escolar, deciden organizar una para ellos, pero Howard tiene un gran problema con la mujer que acompañará a a</desc>
         <episode-num system="onscreen">Temporada 8 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261226000100 -0500" stop="20261226002400 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 8 Episodio 9 — La desviación del tabique
+Sheldon y Raj ven si pueden sobrevivir al calor intenso y el uno al otro, cuando se aventuran a ir al interior de la Tierra en nombre de la ciencia.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 9</episode-num>
+    </programme>
+    <programme start="20261226002400 -0500" stop="20261226004400 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 8 Episodio 10 — La reflexión del champán
+Cuando Sheldon graba el episodio final de Fun with Flags, Bernadette se impacta al conocer los verdaderos sentimientos que tienen sus compañeros de trabajo, por parte de Penny.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 10</episode-num>
+    </programme>
+    <programme start="20261226004400 -0500" stop="20261226010500 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 8 Episodio 11 — La infiltración en la sala blanca
+Amy organiza una cena de noche buena tradicional al estilo Victoriana. El padre de Raj llega de visita, los muchachos intentan deshacerse de un pájaro que dejaron en el cuarto de la limpieza de la universidad.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 11</episode-num>
+    </programme>
+    <programme start="20261226010500 -0500" stop="20261226012700 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 8 Episodio 12 — La desintegración de la sonda espacial
+Raj teme que el prototipo que diseñó no funcionará en el espacio exterior. Cuando Penny y Amy convencen a Leonard y Sheldon de ir de shopping, los chicos contemplan la relación con sus novias.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 12</episode-num>
+    </programme>
+    <programme start="20261226012700 -0500" stop="20261226015000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 8 Episodio 13 — La optimización de la ansiedad
+Cuando Sheldon se convierte en esclavo de la rutina por su trabajo, la pandilla intenta ayudarlo elevando sus niveles de stress. Howard fastidia a Raj con un nuevo juego llamado "Cinnamon or Emily."</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261226015000 -0500" stop="20261226021100 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 2 Episodio 17 — Examen de hernia
+Berta le enseña a Jake algo sobre la limpieza, mientras que Charlie siente dolor después de un encuentro sexual que salió terriblemente mal.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261226021100 -0500" stop="20261226023400 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 2 Episodio 18 — Era Mame, mamá
+Charlie se hace pasar por un homosexual para que Eric, el dueño de la campaña de publicidad, que es homosexual le siga dando cuñas o spots para escribir. Charlie convence a Alan de ir como su pareja a la fiesta de Eric.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 18</episode-num>
+    </programme>
+    <programme start="20261226023400 -0500" stop="20261226025700 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 2 Episodio 19 — Un ruido bajo y gutural con aleteo de lengua
+Alan tiene una cita con Sherri, una mujer que alguna vez salió con Charlie solo para tener sexo con él. A pesar de que ella ya no busca relaciones superficiales, Alan parece no poder olvidar que su hermano y la mujer estuvieron juntos.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 19</episode-num>
+    </programme>
+    <programme start="20261226025700 -0500" stop="20261226032000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 2 Episodio 20 — Siempre quise un mono afeitado
+Evelyn hostiga a Charlie por no llamarle y Judith le cobra a Alan por un par de costosos zapatos deportivos que le compró a Jake.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 20</episode-num>
+    </programme>
+    <programme start="20261226032000 -0500" stop="20261226034000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 2 Episodio 21 — Un hombro en quien llorar
+Mientras revisa los obituarios buscando propiedades potenciales, Evelyn descubre que su segundo marido, Harry, ha muerto.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 21</episode-num>
+    </programme>
+    <programme start="20261226034000 -0500" stop="20261226040300 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 2 Episodio 22 — Mi madre es una bolsa de papas
+Cuando Evelyn le hace un préstamo a Alan para que pueda comprar un Porsche nuevo, Charlie le informa a su hermano que le ha vendido su alma al Diablo. Evelyn demuestra que Charlie tiene razón cuando obliga a Alan a salir en una cita doble.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 22</episode-num>
+    </programme>
+    <programme start="20261226040300 -0500" stop="20261226044200 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 3 Episodio 5 — Miyagi-Do
+En Okinawa, Daniel se encuentra con una vieja amiga y con un viejo enemigo con mucho para enseñarle. La rivalidad de los dojos se vuelve muy peligrosa.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 5</episode-num>
+    </programme>
+    <programme start="20261226044200 -0500" stop="20261226052100 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 3 Episodio 6 — El rey
+Miguel ayuda a Johnny a redactar el mensaje perfecto para enviar por una red social. Kreese busca nuevos reclutas, mientras Daniel y Amanda intentan cerrar Cobra Kai.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 6</episode-num>
+    </programme>
+    <programme start="20261226052100 -0500" stop="20261226060000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">All American</title>
+        <desc lang="es">Temporada 6 Episodio 13 — Victory Lap
+Layla y Jordan se preparan para el día de su boda, Spencer deja de lado el draft de la NFL y Patience tiene una oportunidad.</desc>
+        <episode-num system="onscreen">Temporada 6 Episodio 13</episode-num>
+    </programme>
+    <programme start="20261226060000 -0500" stop="20261226060500 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 3 Episodio 7 — Obstáculos
+Daniel pasa tiempo con Sam, quien no puede perdonarse por lo sucedido en la escuela. Johnny planea abrir un nuevo dojo, pero encontrarle un nombre no será tarea sencilla.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 7</episode-num>
+    </programme>
+    <programme start="20261226060500 -0500" stop="20261226061000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cobra Kai</title>
+        <desc lang="es">Temporada 3 Episodio 8 — El bueno, el malo y el incansable
+Cuando se enteran de la cancelación del Torneo de Karate All Valley, Daniel, Johnny y Kreese asisten a una reunión del ayuntamiento para salvarlo.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 8</episode-num>
+    </programme>
+    <programme start="20261226061000 -0500" stop="20261226075900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Gato con botas: el último deseo</title>
+        <desc lang="es">El Gato con botas agotó ocho de sus nueve vidas, aunque perdió la cuenta por el camino. Para recuperar esas vidas deberá adentrarse en el Bosque Negro y encontrar la mítica Estrella de los deseos en su mayor travesía hasta ahora.</desc>
+    </programme>
+    <programme start="20261226075900 -0500" stop="20261226092600 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Cómo el gringo se robó la Navidad</title>
+        <desc lang="es">La hija de Bennie está de camino a casa para pasar las vacaciones. Sin embargo, le sorprende llegando con su flamante novio, un joven estadounidense no invitado.</desc>
+    </programme>
+    <programme start="20261226092600 -0500" stop="20261226094900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 8 Episodio 14 — La manifestación del troll
+Cuando un acosador en línea destruye el estudio de física de Leonard y Sheldon, los chicos se unen para acabar con él.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 14</episode-num>
+    </programme>
+    <programme start="20261226094900 -0500" stop="20261226100900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 8 Episodio 15 — La regeneración de la tienda de cómics
+Howard recibe noticias impactantes mientras todos se preparan para la reinauguración de la tienda de comics. Mientras, Penny intenta enseñarle a Sheldon como "dejarlo ir".</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 15</episode-num>
+    </programme>
+    <programme start="20261226100900 -0500" stop="20261226103100 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 8 Episodio 16 — La aceleración de la intimidad
+Howard y Bernadette se meten en problemas al regresar del funeral de su madre. Sheldon y Penny acceden a participar en un experimento inusual.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 16</episode-num>
+    </programme>
+    <programme start="20261226103100 -0500" stop="20261226105300 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 8 Episodio 17 — La solicitud de colonización
+Los problemas surgen cuando Amy descubre que Sheldon ha aplicado para una misión sin regreso para colonizar Marte.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 17</episode-num>
+    </programme>
+    <programme start="20261226105300 -0500" stop="20261226111400 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 8 Episodio 18 — La termalización de las sobras
+Raj y Bernadette ayudan a Howard a limpiar la casa de su madre. Leonard se decepciona cuando una revista le da el crédito a Sheldon por su trabajo.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 18</episode-num>
+    </programme>
+    <programme start="20261226111400 -0500" stop="20261226113600 -0500" channel="WarnerChannel.gt">
+        <title lang="es">The Big Bang Theory</title>
+        <desc lang="es">Temporada 8 Episodio 19 — La incursión de Skywalker
+Cuando Leonard y Sheldon son invitados a hablar en la Universidad de California en Berkeley, toman una desviación para escabullirse en Skywalker Ranch y conocer a su ídolo, George Lucas.</desc>
+        <episode-num system="onscreen">Temporada 8 Episodio 19</episode-num>
+    </programme>
+    <programme start="20261226113600 -0500" stop="20261226115900 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 2 Episodio 23 — Pichón, pichón, pichón, pichón
+Cuando Evelyn descubre que Jake pasó todas sus vacaciones de verano con sus otros abuelos, presiona a Alan para que deje a su hijo quedarse con ella por una noche.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 23</episode-num>
+    </programme>
+    <programme start="20261226115900 -0500" stop="20261226122200 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 2 Episodio 24 — ¿Te huele raro eso?
+Charlie tiene relaciones sexuales con Natalie, una hermosa y joven mujer que sin su conocimiento esta casada con Norman, un hombre mayor.</desc>
+        <episode-num system="onscreen">Temporada 2 Episodio 24</episode-num>
+    </programme>
+    <programme start="20261226122200 -0500" stop="20261226124500 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 3 Episodio 1 — El accidente de Alan
+Luego de la caída de Alan, Charlie tiene que cuidar al adolescente y cada vez más odioso Jake durante el fin de semana.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 1</episode-num>
+    </programme>
+    <programme start="20261226124500 -0500" stop="20261226130800 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 3 Episodio 2 — Negocios calientes
+Cuando la directora de la escuela de Jake exige reunirse inmediatamente con Alan respecto a un dibujo que hizo el niño, este le pide ayuda a su hermano.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 2</episode-num>
+    </programme>
+    <programme start="20261226130800 -0500" stop="20261226133200 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 3 Episodio 3 — Las citas misteriosas
+Charlie está consternado al descubrir que la reciente serie de citas de Alan ha sido con Judith. Este teme que si su hermano y su exesposa se reconcilian, él verá muy poco a Jake.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 3</episode-num>
+    </programme>
+    <programme start="20261226133200 -0500" stop="20261226135700 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Dos hombres y medio</title>
+        <desc lang="es">Temporada 3 Episodio 4 — Adiós, hermanito querido
+Alan enfurece a Charlie cuando le da permiso a Berta para que se mude a la casa de la playa por unos días, por lo que Alan decide que él y Jake necesitan mudarse a su propio espacio.</desc>
+        <episode-num system="onscreen">Temporada 3 Episodio 4</episode-num>
+    </programme>
+    <programme start="20261226135700 -0500" stop="20261226153000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Shrek</title>
+        <desc lang="es">Después de que su pantano se llenará de criaturas mágicas, un ogro solitario y gruñón llamado Shrek acepta la misión de rescatar a la bella princesa Fiona, que guarda un oscuro secreto, para que Lord Farquaad pueda casarse con ella.</desc>
+    </programme>
+    <programme start="20261226153000 -0500" stop="20261226170500 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Shrek 2</title>
+        <desc lang="es">Shrek y Fiona, convertida en ogro por amor, viajan a conocer a los padres de la joven, reyes de la mágica tierra de Muy, muy lejano. Horrorizados por el yerno, el rey prepara un complot para deshacerse de él.</desc>
+    </programme>
+    <programme start="20261226170500 -0500" stop="20261226184300 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Shrek tercero</title>
+        <desc lang="es">Cuando Shrek se casó con Fiona, lo último que se imaginó es que podría convertirse en el siguiente rey. Pero cuando su suegro, el rey Harold, muere sin previo aviso, es exactamente lo que le espera.</desc>
+    </programme>
+    <programme start="20261226184300 -0500" stop="20261226202300 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Shrek para siempre</title>
+        <desc lang="es">Aburrido de su vida, Shrek hace un pacto con Rumpelstiltskin para volver a sentirse como un verdadero ogro, pero es engañado y enviado a una retorcida versión de Muy Muy Lejano. Deberá restaurar su mundo y recuperar el amor de Fiona.</desc>
+    </programme>
+    <programme start="20261226202300 -0500" stop="20261226220000 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Kung Fu Panda</title>
+        <desc lang="es">Po es un loco del kung-fu. Cuando el destino quiere que sea el escogido para cumplir con una antigua profecía, se presenta la oportunidad de sus sueños. Entrará en el mundo de tal arte marcial para estudiar con sus ídolos.</desc>
+    </programme>
+    <programme start="20261226220000 -0500" stop="20261226233500 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Kung Fu Panda 2</title>
+        <desc lang="es">Po, el panda convertido en Guerrero Dragón, y los Cinco Furiosos luchan contra Lord Shen, que quiere destruir la tradición del Kung fu y conquistar China. Mientras pelea, Po descubrirá su verdadero origen.</desc>
+    </programme>
+    <programme start="20261226233500 -0500" stop="20261227012100 -0500" channel="WarnerChannel.gt">
+        <title lang="es">Kung Fu Panda 3</title>
+        <desc lang="es">Cuando Po se reencuentra con su padre perdido, ambos emprenden un viaje a un paraíso secreto. Sin embargo, Po tiene una nueva misión: el villano Kai ha empezado a atacar a los maestros Kung Fu para quedarse con sus poderes.</desc>
     </programme>
 </tv>
